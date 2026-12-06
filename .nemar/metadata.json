@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures",
-  "description": "Raw BIDS BrainVision EEG recordings from 27 adults performing temporal reproduction tasks under Blocked Reproduction and Interleaved Reproduction conditions. The dataset examines how range contexts modulate time perception and its EEG signatures. Recordings comprise 64 channels sampled at 1000 Hz, totaling about 50 hours of data.",
-  "methods_description": "EEG was recorded with Brain Products amplifiers from 63 scalp channels plus one VEOG channel at 1000 Hz, with an online reference at FCz. Participants performed blocked and interleaved temporal reproduction tasks. Recordings were de-identified by stripping timestamps while the EEG signal data were preserved losslessly.",
+  "description": "Raw BrainVision EEG recordings from 27 adults performing temporal reproduction tasks under Blocked Reproduction and Interleaved Reproduction conditions. The dataset examines how range contexts modulate time perception and its EEG signatures. It comprises about 50 hours of continuous 64-channel recordings, including a VEOG channel, sampled at 1000 Hz.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers from 63 scalp channels plus one VEOG channel at 1000 Hz, with an online reference at FCz. Participants completed Blocked Reproduction (BR) and Interleaved Reproduction (IR) temporal reproduction tasks.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,7 +43,7 @@
       "term": "range context"
     },
     {
-      "term": "blocked vs. interleaved design"
+      "term": "blocked vs interleaved design"
     }
   ],
   "related_identifiers": [
@@ -83,7 +83,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "fdf69423dcd0b6b92ace6c7bbfd610a39658d264f0a0c03dfa2e7199bfb538d1"
+  "source_hash": "cc4194ed4e09c2579e2f1edf27310a4ea60e9b2a35774e737f88f052cefc9fe5"
 }
