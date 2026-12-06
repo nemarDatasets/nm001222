@@ -1,2 +1,7 @@
+1.0.1 2026-12-06
+  - Retyped VEOG (channel 32) from EEG to EOG across all 27 *_channels.tsv files and set EEGChannelCount=63, EOGChannelCount=1, and EEGReference='FCz' across all 27 *_eeg.json files.
+  - Stripped UTF-8 BOM (0xEF 0xBB 0xBF) from all 27 *_channels.tsv files.
+  - Updated EthicsApprovals in dataset_description.json to the pure verbatim substring of doi:10.1111/psyp.14585 Section 2.1.
+  - Updated README with accurate 63+1 montage, FCz online reference, sub-010 age 37 vs paper demographics, BrainAmp .vhdr filter details, and derivatives/neuralreport/ documentation.
 1.0.0 2026-12-06
-  - Clean BIDS release (CC0-1.0) preserving all 27 native BrainVision EEG recordings with acquisition timestamps scrubbed, BOM stripped, units fixed, and non-BIDS derivatives folder excluded.
+  - Initial BIDS release (CC0-1.0) packaging all 27 native BrainVision EEG recordings with New Segment timestamps scrubbed, scans.tsv acq_time='n/a', event sidecar units fixed, and non-BIDS upstream scripts/PNGs excluded.

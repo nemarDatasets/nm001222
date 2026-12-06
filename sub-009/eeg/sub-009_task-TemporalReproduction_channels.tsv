@@ -1,4 +1,4 @@
-﻿name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
 Fp1	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 Fp2	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 F7	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
@@ -30,7 +30,7 @@ Fpz	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 O1	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 Oz	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 O2	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
-VEOG	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
+VEOG	EOG	µV	0.015915494309189534	1000.0	ElectroOculoGram	1000.0	good	n/a
 AF7	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 AF3	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
 AF4	EEG	µV	0.015915494309189534	1000.0	ElectroEncephaloGram	1000.0	good	n/a
