@@ -1,0 +1,75 @@
+{
+  "onset": {
+    "Description": "Event onset",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "BrainVision event number and type (string)",
+    "Levels": {
+      "Comment/ControlBox is not connected via USB": "BrainVision recording software status comment",
+      "New Segment/": "BrainVision recording segment boundary marker",
+      "Stimulus/S 11": "Condition BR short range target 1 start cue",
+      "Stimulus/S 12": "Condition BR short range target 2 start cue",
+      "Stimulus/S 13": "Condition BR short range target 3 start cue",
+      "Stimulus/S 24": "Condition BR long range target 4 start cue",
+      "Stimulus/S 25": "Condition BR long range target 5 start cue",
+      "Stimulus/S 26": "Condition BR long range target 6 start cue",
+      "Stimulus/S 31": "Condition IR short range target 1 start cue",
+      "Stimulus/S 32": "Condition IR short range target 2 start cue",
+      "Stimulus/S 33": "Condition IR short range target 3 start cue",
+      "Stimulus/S 34": "Condition IR long range target 4 start cue",
+      "Stimulus/S 35": "Condition IR long range target 5 start cue",
+      "Stimulus/S 36": "Condition IR long range target 6 start cue",
+      "Stimulus/S 41": "Condition BR short range target 1 end cue",
+      "Stimulus/S 42": "Condition BR short range target 2 end cue",
+      "Stimulus/S 43": "Condition BR short range target 3 end cue",
+      "Stimulus/S 54": "Condition BR long range target 4 end cue",
+      "Stimulus/S 55": "Condition BR long range target 5 end cue",
+      "Stimulus/S 56": "Condition BR long range target 6 end cue",
+      "Stimulus/S 61": "Condition IR short range target 1 end cue",
+      "Stimulus/S 62": "Condition IR short range target 2 end cue",
+      "Stimulus/S 63": "Condition IR short range target 3 end cue",
+      "Stimulus/S 64": "Condition IR long range target 4 end cue",
+      "Stimulus/S 65": "Condition IR long range target 5 end cue",
+      "Stimulus/S 66": "Condition IR long range target 6 end cue",
+      "Stimulus/S 95": "Fixation dot cue",
+      "Stimulus/S 97": "Trial end cue",
+      "Stimulus/S 98": "Experiment start cue",
+      "Stimulus/S 99": "Experiment end cue",
+      "Stimulus/S111": "Condition BR short range target 1 reproduction start cue",
+      "Stimulus/S112": "Condition BR short range target 2 reproduction start cue",
+      "Stimulus/S113": "Condition BR short range target 3 reproduction start cue",
+      "Stimulus/S124": "Condition BR long range target 4 reproduction start cue",
+      "Stimulus/S125": "Condition BR long range target 5 reproduction start cue",
+      "Stimulus/S126": "Condition BR long range target 6 reproduction start cue",
+      "Stimulus/S131": "Condition IR short range target 1 reproduction start cue",
+      "Stimulus/S132": "Condition IR short range target 2 reproduction start cue",
+      "Stimulus/S133": "Condition IR short range target 3 reproduction start cue",
+      "Stimulus/S134": "Condition IR long range target 4 reproduction start cue",
+      "Stimulus/S135": "Condition IR long range target 5 reproduction start cue",
+      "Stimulus/S136": "Condition IR long range target 6 reproduction start cue",
+      "Stimulus/S141": "Condition BR short range target 1 reproduction end cue",
+      "Stimulus/S142": "Condition BR short range target 2 reproduction end cue",
+      "Stimulus/S143": "Condition BR short range target 3 reproduction end cue",
+      "Stimulus/S154": "Condition BR long range target 4 reproduction end cue",
+      "Stimulus/S155": "Condition BR long range target 5 reproduction end cue",
+      "Stimulus/S156": "Condition BR long range target 6 reproduction end cue",
+      "Stimulus/S161": "Condition IR short range target 1 reproduction end cue",
+      "Stimulus/S162": "Condition IR short range target 2 reproduction end cue",
+      "Stimulus/S163": "Condition IR short range target 3 reproduction end cue",
+      "Stimulus/S164": "Condition IR long range target 4 reproduction end cue",
+      "Stimulus/S165": "Condition IR long range target 5 reproduction end cue",
+      "Stimulus/S166": "Condition IR long range target 6 reproduction end cue"
+    }
+  },
+  "value": {
+    "Description": "Event value (string)"
+  },
+  "sample": {
+    "Description": "Event onset sample index"
+  }
+}

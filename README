@@ -1,0 +1,22 @@
+# Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures. This deposit contains 27 participant(s); 27 EEG recording(s); task(s): TemporalReproduction. Source record: https://doi.gin.g-node.org/10.12751/g-node.89s154 (doi:10.12751/g-node.89s154).
+
+## Scope and conversion
+
+Preserved all 27 native BIDS BrainVision EEG recordings (`sub-001` through `sub-027`, 64 channels at 1000.0 Hz, Brain Products) from https://doi.gin.g-node.org/10.12751/g-node.89s154 (doi:10.12751/g-node.89s154) without altering the underlying signal values (`DatasetType`: `raw`). For de-identification, `New Segment` timestamps in `*.vmrk` were stripped and `acq_time` in `*_scans.tsv` was set to `n/a`; UTF-8 BOMs were removed from TSV tables and root `task-TemporalReproduction_events.json` was normalized (`Units: s`). Upstream analysis R/Rmd scripts, summary CSV tables, and PNG figures under `derivatives/` were excluded; see the pinned source DOI above.
+
+## Citation and contact
+
+Cemre Baykan, Xiuna Zhu, Artyom Zinchenko, Zhuanghua Shi. "Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures". https://doi.gin.g-node.org/10.12751/g-node.89s154 (doi:10.12751/g-node.89s154). Associated paper: https://doi.org/10.1111/psyp.14585.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the GIN DataCite licence).
+- Ethics approvals recorded in dataset_description.json: All participants signed informed consent forms before the experiment and received 9 Euros per hour or course credit for their participation. The study was approved by the Ethics Board of the Department of Psychology at LMU Munich. (doi:10.1111/psyp.14585, Methods)
+
+## At a glance
+
+- 27 participant(s); 27 EEG recording(s); task(s): TemporalReproduction; device: Brain Products; sampling 1000.0 Hz; total measured duration 50.33 hours.

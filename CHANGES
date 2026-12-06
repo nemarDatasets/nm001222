@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Clean BIDS release (CC0-1.0) preserving all 27 native BrainVision EEG recordings with acquisition timestamps scrubbed, BOM stripped, units fixed, and non-BIDS derivatives folder excluded.

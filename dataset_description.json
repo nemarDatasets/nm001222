@@ -1,0 +1,33 @@
+{
+  "Name": "Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Cemre Baykan",
+    "Xiuna Zhu",
+    "Artyom Zinchenko",
+    "Zhuanghua Shi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR Digestion Framework (native BIDS hygiene & de-identification)",
+      "Version": "1.0.0"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.89s154",
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.89s154"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All participants signed informed consent forms before the experiment and received 9 Euros per hour or course credit for their participation. The study was approved by the Ethics Board of the Department of Psychology at LMU Munich. (doi:10.1111/psyp.14585, Methods)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.gin.g-node.org/10.12751/g-node.89s154",
+    "https://doi.org/10.1111/psyp.14585"
+  ],
+  "HowToAcknowledge": "Please cite the original GIN deposit and Psychophysiology publication listed in SourceDatasets and ReferencesAndLinks."
+}
