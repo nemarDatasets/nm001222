@@ -29,5 +29,6 @@
     "https://doi.gin.g-node.org/10.12751/g-node.89s154",
     "https://doi.org/10.1111/psyp.14585"
   ],
-  "HowToAcknowledge": "Please cite the original GIN deposit and Psychophysiology publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original GIN deposit and Psychophysiology publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001222"
 }
