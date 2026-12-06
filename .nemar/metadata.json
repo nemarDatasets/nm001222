@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures",
+  "description": "Raw BIDS BrainVision EEG recordings from 27 adults performing temporal reproduction tasks under Blocked Reproduction and Interleaved Reproduction conditions. The dataset examines how range contexts modulate time perception and its EEG signatures. Recordings comprise 64 channels sampled at 1000 Hz, totaling about 50 hours of data.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers from 63 scalp channels plus one VEOG channel at 1000 Hz, with an online reference at FCz. Participants performed blocked and interleaved temporal reproduction tasks. Recordings were de-identified by stripping timestamps while the EEG signal data were preserved losslessly.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Cemre Baykan": {
       "orcid": "0000-0003-3933-932X",
@@ -24,6 +29,23 @@
     },
     "Zhuanghua Shi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "time perception"
+    },
+    {
+      "term": "temporal reproduction"
+    },
+    {
+      "term": "range context"
+    },
+    {
+      "term": "blocked vs. interleaved design"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.89s154",
@@ -46,14 +68,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Blocked vs. Interleaved: How range contexts modulate time perception and its EEG signatures",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "21.60 GB (83 files)"
   ],
@@ -66,26 +85,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains raw BIDS-formatted EEG recordings from 27 participants performing a temporal reproduction task. It was collected to examine how blocked versus interleaved range contexts modulate time perception and its neural signatures. Recordings were made with a 64-channel Brain Products system at 1000 Hz.",
-  "methods_description": "64-channel Brain Products EEG was recorded at 1000 Hz while 27 participants performed a temporal reproduction task. For de-identification, New Segment timestamps in the .vmrk files were removed and acquisition times were set to n/a.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Time Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
-    },
-    {
-      "term": "temporal reproduction"
-    },
-    {
-      "term": "range context"
-    },
-    {
-      "term": "blocked vs. interleaved design"
-    }
-  ],
-  "source_hash": "a766ed3901c933da6d7dccd7df7a6903ccd15c65cd841b5d853503b7f316f0bb"
+  "source_hash": "fdf69423dcd0b6b92ace6c7bbfd610a39658d264f0a0c03dfa2e7199bfb538d1"
 }
